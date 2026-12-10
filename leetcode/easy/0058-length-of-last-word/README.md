@@ -51,8 +51,8 @@ Explanation: The last word is "joyboy" with length 6.
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.1 MB (beats 57.25%)  
-**Submitted:** 2026-12-10T04:10:44.888Z  
+**Memory:** 19.3 MB (beats 25.58%)  
+**Submitted:** 2026-12-10T04:13:01.233Z  
 
 ```py
 class Solution(object):
